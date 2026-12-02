@@ -81,7 +81,6 @@
       "telephone": "+27767961478",
       "address": { "@id": "https://www.neovibe.co/#address" },
       "geo": { "@type": "GeoCoordinates", "latitude": -34.4187, "longitude": 19.2345 },
-      "priceRange": "Quoted per project (ZAR)",
       "currenciesAccepted": "ZAR",
       "paymentAccepted": "Card, EFT",
       "hasOfferCatalog": {
@@ -131,12 +130,23 @@
       "inLanguage": "en-ZA"
     },
     {
+      "@type": "WebPage",
+      "@id": "https://www.neovibe.co/#webpage",
+      "url": "https://www.neovibe.co/",
+      "name": "NeoVibe | Digital experiences that guide",
+      "isPartOf": { "@id": "https://www.neovibe.co/#website" },
+      "about": { "@id": "https://www.neovibe.co/#org" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.neovibe.co/og.png", "width": 1200, "height": 630 },
+      "inLanguage": "en-ZA",
+      "dateModified": "2026-12-02"
+    },
+    {
       "@type": "FAQPage",
       "@id": "https://www.neovibe.co/#faq",
       "mainEntity": [
         { "@type": "Question", "name": "What does NeoVibe make?", "acceptedAnswer": { "@type": "Answer", "text": "Digital products that guide people to a decision: guided customer journeys, interactive replacements for PDFs, and the automation behind them." } },
         { "@type": "Question", "name": "Who is NeoVibe for?", "acceptedAnswer": { "@type": "Answer", "text": "Businesses whose customers face too much choice or too much paperwork. We started in hospitality and wellness, and the same approach works for any service business." } },
-        { "@type": "Question", "name": "How is NeoVibe priced?", "acceptedAnswer": { "@type": "Answer", "text": "Every project is quoted in South African rand and agreed in writing before work starts: a once-off build fee, with optional monthly hosting and care." } },
+        { "@type": "Question", "name": "How is NeoVibe priced?", "acceptedAnswer": { "@type": "Answer", "text": "Two ways. Self-serve plans, with clear prices shown before you sign up, are opening soon. Larger projects are scoped with you and priced in writing before anything starts." } },
         { "@type": "Question", "name": "Where is NeoVibe based?", "acceptedAnswer": { "@type": "Answer", "text": "Hermanus, in the Western Cape, South Africa. We work with clients anywhere." } }
       ]
     }
@@ -251,7 +261,8 @@ h2 em{font-style:italic;color:var(--or);font-weight:300}
 /* pricing */
 .price{margin-top:clamp(40px,6vw,64px);display:grid;gap:22px;grid-template-columns:1fr}
 .pcard{border:1px solid var(--hair);border-radius:6px;padding:28px 26px 30px;background:linear-gradient(180deg,rgba(242,236,225,.03),transparent)}
-.pcard .k{font:500 10.5px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--or)}
+.pcard .k{display:flex;align-items:center;gap:10px;font:500 10.5px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--or)}
+.soon{font:500 9px/1 var(--mono);letter-spacing:.2em;color:var(--iv);border:1px solid var(--hair2);border-radius:999px;padding:5px 8px 4px}
 .pcard b{display:block;margin-top:14px;font:350 28px/1.1 var(--disp);letter-spacing:-.015em}
 .pcard p{margin-top:10px;font:400 15px/1.6 var(--sans);color:var(--mu2)}
 @media(min-width:900px){.price{grid-template-columns:repeat(3,1fr)}}
@@ -397,14 +408,14 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
 
   <section id="pricing" aria-labelledby="price-h" style="padding-top:0">
     <div class="wrap">
-      <p class="sec-k">How pricing works <b>03</b></p>
-      <h2 id="price-h" class="split">Clear prices, <em>agreed upfront.</em></h2>
+      <p class="sec-k">Ways in <b>03</b></p>
+      <h2 id="price-h" class="split">Simple to start. <em>Room to grow.</em></h2>
       <div class="price">
-        <div class="pcard rv"><p class="k">Build</p><b>Once-off project fee</b><p>Scoped and quoted in rand before any work starts. You see exactly what is included.</p></div>
-        <div class="pcard rv"><p class="k">Care</p><b>Optional monthly plan</b><p>Hosting, updates and small changes, billed monthly. Cancel with one month's notice.</p></div>
-        <div class="pcard rv"><p class="k">Pay</p><b>Secure online payment</b><p>Pay invoices by card or EFT through a secure, PCI-compliant payment provider. We never see or store your card details.</p></div>
+        <div class="pcard rv"><p class="k">Self-serve <span class="soon">Opening soon</span></p><b>Drop it in. Go live.</b><p>We're building an engine that turns what you already have into a finished, guided experience. Sign up, pay online, and you're live.</p></div>
+        <div class="pcard rv"><p class="k">Built with you</p><b>Bigger ideas, built properly</b><p>For larger projects we work alongside your team. Scope and price are agreed in writing before anything starts.</p></div>
+        <div class="pcard rv"><p class="k">Pay</p><b>Secure online payment</b><p>Pay by card or EFT through a secure, PCI-compliant payment provider. We never see or store your card details.</p></div>
       </div>
-      <p class="fine">Prices include VAT where applicable. See our <a href="/terms/">terms</a>, <a href="/refunds/">refund and cancellation policy</a> and <a href="/privacy/">privacy policy</a>.</p>
+      <p class="fine">Prices are in South African rand, include VAT where applicable, and are shown before you pay. See our <a href="/terms/">terms</a>, <a href="/refunds/">refund and cancellation policy</a> and <a href="/privacy/">privacy policy</a>.</p>
     </div>
   </section>
 
@@ -415,7 +426,7 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
       <div class="faq">
         <details><summary>What does NeoVibe make?<i aria-hidden="true"></i></summary><p>Digital products that guide people to a decision: guided customer journeys, interactive replacements for PDFs, and the automation behind them.</p></details>
         <details><summary>Who is it for?<i aria-hidden="true"></i></summary><p>Businesses whose customers face too much choice or too much paperwork. We started in hospitality and wellness, and the same approach works for any service business.</p></details>
-        <details><summary>How is it priced?<i aria-hidden="true"></i></summary><p>Every project is quoted in South African rand and agreed in writing before work starts: a once-off build fee, with optional monthly hosting and care.</p></details>
+        <details><summary>How is it priced?<i aria-hidden="true"></i></summary><p>Two ways. Self-serve plans, with clear prices shown before you sign up, are opening soon. Larger projects are scoped with you and priced in writing before anything starts.</p></details>
         <details><summary>Where are you based?<i aria-hidden="true"></i></summary><p>Hermanus, in the Western Cape, South Africa. We work with clients anywhere.</p></details>
       </div>
     </div>

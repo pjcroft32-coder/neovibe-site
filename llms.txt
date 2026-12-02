@@ -1,0 +1,26 @@
+# NeoVibe
+
+> NeoVibe Digital (Pty) Ltd is a South African studio, based in Hermanus, Western Cape, that builds digital products which guide people to a decision: guided customer journeys, interactive replacements for static PDFs, and the automation behind them. Launching soon; working prototypes exist.
+
+## Products
+- Concierge: a mobile-first guided journey that replaces long menus and rate cards. Customers answer a few simple questions, see a small set of personalised recommendations with durations and prices, and hand over to the business on WhatsApp. First built for hotel spas and wellness.
+- Interactive documents ("the PDF, reimagined"): brochures, proposals, portfolios and price lists rebuilt as interactive links that work on a phone and end in one clear next step.
+- Automation: enquiry routing, WhatsApp and email handovers, follow-ups and AI-assisted workflows that remove repetitive admin.
+
+## Who it is for
+Hospitality, wellness and service businesses whose customers face too much choice or too much paperwork. Clients in South Africa and anywhere else.
+
+## Pricing
+Quoted per project in South African rand: a once-off build fee, with optional monthly hosting and care.
+
+## Contact
+- Email: hello@neovibe.co
+- Phone and WhatsApp: +27 76 796 1478
+- Address: 40 Golden Hind, Mariners Village, 140 Church Street, Hermanus, 7200, South Africa
+- Company registration: 2026/706656/07
+
+## Pages
+- [Home](https://www.neovibe.co/)
+- [Terms and conditions](https://www.neovibe.co/terms/)
+- [Refunds, cancellations and delivery](https://www.neovibe.co/refunds/)
+- [Privacy policy](https://www.neovibe.co/privacy/)

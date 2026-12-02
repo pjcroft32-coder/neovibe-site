@@ -45,51 +45,93 @@
       "@id": "https://www.neovibe.co/#org",
       "name": "NeoVibe",
       "legalName": "NeoVibe Digital (Pty) Ltd",
-      "alternateName": ["NeoVibe Digital", "Neo Vibe"],
+      "alternateName": [
+        "NeoVibe Digital",
+        "Neo Vibe"
+      ],
       "url": "https://www.neovibe.co/",
       "logo": "https://www.neovibe.co/logo.png",
       "image": "https://www.neovibe.co/og.png",
       "email": "hello@neovibe.co",
-      "telephone": "+27767961478",
       "foundingDate": "2026-09-03",
-      "founder": { "@type": "Person", "name": "Paul Croft", "jobTitle": "Founder and Director" },
-      "identifier": { "@type": "PropertyValue", "propertyID": "CIPC registration number", "value": "2026/706656/07" },
-      "address": { "@id": "https://www.neovibe.co/#address" },
-      "areaServed": [{ "@type": "Country", "name": "South Africa" }, "Worldwide"],
+      "founder": {
+        "@type": "Person",
+        "name": "Paul Croft",
+        "jobTitle": "Founder and Director"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "CIPC registration number",
+        "value": "2026/706656/07"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "South Africa"
+        },
+        "Worldwide"
+      ],
       "slogan": "Digital experiences that guide.",
       "description": "NeoVibe Digital is a South African studio that builds guided customer journeys, interactive replacements for static PDFs, and the automation behind them, for hospitality, wellness and service businesses.",
-      "knowsAbout": ["Guided customer journeys", "Conversational commerce", "WhatsApp handover", "Interactive documents", "Digital proposals", "Interactive price lists", "Business process automation", "AI-assisted product design", "Mobile-first web experiences", "Hospitality technology", "Spa and wellness technology"],
-      "contactPoint": [{ "@type": "ContactPoint", "contactType": "sales", "email": "hello@neovibe.co", "telephone": "+27767961478", "areaServed": "ZA", "availableLanguage": ["English"] }]
-    },
-    {
-      "@type": "PostalAddress",
-      "@id": "https://www.neovibe.co/#address",
-      "streetAddress": "40 Golden Hind, Mariners Village, 140 Church Street",
-      "addressLocality": "Hermanus",
-      "addressRegion": "Western Cape",
-      "postalCode": "7200",
-      "addressCountry": "ZA"
+      "knowsAbout": [
+        "Guided customer journeys",
+        "Conversational commerce",
+        "WhatsApp handover",
+        "Interactive documents",
+        "Digital proposals",
+        "Interactive price lists",
+        "Business process automation",
+        "AI-assisted product design",
+        "Mobile-first web experiences",
+        "Hospitality technology",
+        "Spa and wellness technology"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "hello@neovibe.co",
+          "areaServed": "ZA",
+          "availableLanguage": [
+            "English"
+          ]
+        }
+      ]
     },
     {
       "@type": "ProfessionalService",
       "@id": "https://www.neovibe.co/#business",
       "name": "NeoVibe Digital",
-      "parentOrganization": { "@id": "https://www.neovibe.co/#org" },
+      "parentOrganization": {
+        "@id": "https://www.neovibe.co/#org"
+      },
       "url": "https://www.neovibe.co/",
       "image": "https://www.neovibe.co/og.png",
       "email": "hello@neovibe.co",
-      "telephone": "+27767961478",
-      "address": { "@id": "https://www.neovibe.co/#address" },
-      "geo": { "@type": "GeoCoordinates", "latitude": -34.4187, "longitude": 19.2345 },
       "currenciesAccepted": "ZAR",
       "paymentAccepted": "Card, EFT",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "NeoVibe digital products",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@id": "https://www.neovibe.co/#concierge" } },
-          { "@type": "Offer", "itemOffered": { "@id": "https://www.neovibe.co/#documents" } },
-          { "@type": "Offer", "itemOffered": { "@id": "https://www.neovibe.co/#automation" } }
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.neovibe.co/#concierge"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.neovibe.co/#documents"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.neovibe.co/#automation"
+            }
+          }
         ]
       }
     },
@@ -98,9 +140,14 @@
       "@id": "https://www.neovibe.co/#concierge",
       "name": "Guided customer journeys (NeoVibe Concierge)",
       "serviceType": "Guided discovery and recommendation experience",
-      "provider": { "@id": "https://www.neovibe.co/#org" },
+      "provider": {
+        "@id": "https://www.neovibe.co/#org"
+      },
       "areaServed": "ZA",
-      "audience": { "@type": "BusinessAudience", "audienceType": "Hotels, spas, wellness, hospitality and service businesses" },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Hotels, spas, wellness, hospitality and service businesses"
+      },
       "description": "A mobile-first guided journey that replaces long menus and rate cards. Customers answer a few simple questions, see a small set of personalised recommendations with durations and prices, and hand over to the business on WhatsApp to enquire or book."
     },
     {
@@ -108,7 +155,9 @@
       "@id": "https://www.neovibe.co/#documents",
       "name": "Interactive documents (the PDF, reimagined)",
       "serviceType": "Interactive digital brochures, proposals and price lists",
-      "provider": { "@id": "https://www.neovibe.co/#org" },
+      "provider": {
+        "@id": "https://www.neovibe.co/#org"
+      },
       "areaServed": "ZA",
       "description": "Brochures, proposals, portfolios and price lists turned into a polished, interactive link that explains itself, works on a phone and ends with a clear next step, instead of a static PDF attachment."
     },
@@ -117,7 +166,9 @@
       "@id": "https://www.neovibe.co/#automation",
       "name": "Automation and AI workflows",
       "serviceType": "Business process automation",
-      "provider": { "@id": "https://www.neovibe.co/#org" },
+      "provider": {
+        "@id": "https://www.neovibe.co/#org"
+      },
       "areaServed": "ZA",
       "description": "The quiet back office behind the experience: enquiries routed to the right person, WhatsApp and email handovers, follow-ups, and AI-assisted workflows that remove repetitive admin."
     },
@@ -126,7 +177,9 @@
       "@id": "https://www.neovibe.co/#website",
       "url": "https://www.neovibe.co/",
       "name": "NeoVibe",
-      "publisher": { "@id": "https://www.neovibe.co/#org" },
+      "publisher": {
+        "@id": "https://www.neovibe.co/#org"
+      },
       "inLanguage": "en-ZA"
     },
     {
@@ -134,9 +187,18 @@
       "@id": "https://www.neovibe.co/#webpage",
       "url": "https://www.neovibe.co/",
       "name": "NeoVibe | Digital experiences that guide",
-      "isPartOf": { "@id": "https://www.neovibe.co/#website" },
-      "about": { "@id": "https://www.neovibe.co/#org" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.neovibe.co/og.png", "width": 1200, "height": 630 },
+      "isPartOf": {
+        "@id": "https://www.neovibe.co/#website"
+      },
+      "about": {
+        "@id": "https://www.neovibe.co/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.neovibe.co/og.png",
+        "width": 1200,
+        "height": 630
+      },
       "inLanguage": "en-ZA",
       "dateModified": "2026-12-02"
     },
@@ -144,10 +206,38 @@
       "@type": "FAQPage",
       "@id": "https://www.neovibe.co/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "What does NeoVibe make?", "acceptedAnswer": { "@type": "Answer", "text": "Digital products that guide people to a decision: guided customer journeys, interactive replacements for PDFs, and the automation behind them." } },
-        { "@type": "Question", "name": "Who is NeoVibe for?", "acceptedAnswer": { "@type": "Answer", "text": "Businesses whose customers face too much choice or too much paperwork. We started in hospitality and wellness, and the same approach works for any service business." } },
-        { "@type": "Question", "name": "How is NeoVibe priced?", "acceptedAnswer": { "@type": "Answer", "text": "Two ways. Self-serve plans, with clear prices shown before you sign up, are opening soon. Larger projects are scoped with you and priced in writing before anything starts." } },
-        { "@type": "Question", "name": "Where is NeoVibe based?", "acceptedAnswer": { "@type": "Answer", "text": "Hermanus, in the Western Cape, South Africa. We work with clients anywhere." } }
+        {
+          "@type": "Question",
+          "name": "What does NeoVibe make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital products that guide people to a decision: guided customer journeys, interactive replacements for PDFs, and the automation behind them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is NeoVibe for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Businesses whose customers face too much choice or too much paperwork. We started in hospitality and wellness, and the same approach works for any service business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is NeoVibe priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two ways. Self-serve plans, with clear prices shown before you sign up, are opening soon. Larger projects are scoped with you and priced in writing before anything starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is NeoVibe based?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hermanus, in the Western Cape, South Africa. We work with clients anywhere."
+          }
+        }
       ]
     }
   ]
@@ -342,7 +432,7 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
     <h1>Digital experiences that <em class="rot" data-words="guide,listen,explain,sell,remember"><span class="c">guide.</span></em></h1>
     <p class="lede">We build products that ask the right questions, cut through the noise and hand your customer to a real person at the right moment. Something new is taking shape.</p>
     <div class="heroFoot">
-      <a class="cta" data-mag href="https://wa.me/27767961478?text=Hi%20NeoVibe%2C%20I%27d%20like%20early%20access." rel="noopener"><span>Get early access</span><i aria-hidden="true">→</i></a>
+      <a class="cta" data-mag href="mailto:hello@neovibe.co?subject=Early%20access"><span>Get early access</span><i aria-hidden="true">→</i></a>
       <a class="scroll" href="#make"><i aria-hidden="true"></i>What we make</a>
     </div>
   </div>
@@ -437,10 +527,9 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
       <p class="sec-k">Early access</p>
       <h2 id="close-h" class="split">Be first <em>through the door.</em></h2>
       <div class="actions">
-        <a class="cta" data-mag href="https://wa.me/27767961478?text=Hi%20NeoVibe%2C%20I%27d%20like%20early%20access." rel="noopener"><span>Message us on WhatsApp</span><i aria-hidden="true">→</i></a>
-        <a class="ghost" data-mag href="mailto:hello@neovibe.co?subject=Early%20access">hello@neovibe.co</a>
+        <a class="cta" data-mag href="mailto:hello@neovibe.co?subject=Early%20access"><span>Email hello@neovibe.co</span><i aria-hidden="true">→</i></a>
       </div>
-      <p class="note">WhatsApp opens with a short message ready. You'll see it before it sends.</p>
+      <p class="note">Tell us a little about your business. We reply personally.</p>
     </div>
   </section>
 </main>
@@ -450,11 +539,11 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
     <div class="fgrid">
       <div>
         <p class="fk">Company</p>
-        <p>NeoVibe Digital (Pty) Ltd<br>Registration number 2026/706656/07<br>40 Golden Hind, Mariners Village<br>140 Church Street, Hermanus, 7200<br>Western Cape, South Africa</p>
+        <p>NeoVibe Digital (Pty) Ltd<br>Registration number 2026/706656/07<br>South Africa</p>
       </div>
       <div>
         <p class="fk">Contact</p>
-        <ul><li><a href="mailto:hello@neovibe.co">hello@neovibe.co</a></li><li><a href="tel:+27767961478">+27 76 796 1478</a></li><li><a href="https://wa.me/27767961478" rel="noopener">WhatsApp</a></li></ul>
+        <ul><li><a href="mailto:hello@neovibe.co">hello@neovibe.co</a></li></ul>
       </div>
       <div>
         <p class="fk">Policies</p>

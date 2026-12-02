@@ -19,6 +19,10 @@ Self-serve plans with prices shown before sign-up (opening soon), and larger pro
 
 ## Pages
 - [Home](https://www.neovibe.co/)
+- [Concierge: guided customer journeys](https://www.neovibe.co/concierge/)
+- [Interactive documents: the PDF, reimagined](https://www.neovibe.co/interactive-documents/)
+- [Automation and AI workflows](https://www.neovibe.co/automation/)
+- [About NeoVibe](https://www.neovibe.co/about/)
 - [Terms and conditions](https://www.neovibe.co/terms/)
 - [Refunds, cancellations and delivery](https://www.neovibe.co/refunds/)
 - [Privacy policy](https://www.neovibe.co/privacy/)

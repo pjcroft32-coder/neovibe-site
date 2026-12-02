@@ -3,22 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NeoVibe Digital | Guided digital experiences, interactive documents and automation</title>
-<meta name="description" content="NeoVibe Digital builds guided customer journeys, interactive replacements for the PDF, and the quiet automation behind them. Built in Hermanus, South Africa. Launching soon.">
+<title>NeoVibe | Guided digital experiences and automation, South Africa</title>
+<meta name="description" content="NeoVibe builds guided customer journeys, interactive documents that replace the PDF, and AI automation for businesses in South Africa and beyond. Launching soon.">
 <link rel="canonical" href="https://www.neovibe.co/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0B0A09">
+<meta name="application-name" content="NeoVibe">
+<meta name="apple-mobile-web-app-title" content="NeoVibe">
 <meta name="color-scheme" content="dark">
 <meta name="author" content="NeoVibe Digital (Pty) Ltd">
 <meta name="geo.region" content="ZA-WC">
-<meta name="geo.placename" content="Hermanus">
+<meta name="geo.placename" content="Hermanus, Western Cape, South Africa">
+<meta name="geo.position" content="-34.4187;19.2345">
+<meta name="ICBM" content="-34.4187, 19.2345">
+<meta name="keywords" content="NeoVibe, NeoVibe Digital, guided customer journey, interactive documents, PDF alternative, digital rate card, WhatsApp handover, business automation, AI automation South Africa, hospitality technology, spa technology, Hermanus">
+<link rel="alternate" hreflang="en-za" href="https://www.neovibe.co/">
+<link rel="alternate" hreflang="x-default" href="https://www.neovibe.co/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NeoVibe">
 <meta property="og:locale" content="en_ZA">
 <meta property="og:url" content="https://www.neovibe.co/">
 <meta property="og:title" content="NeoVibe | Digital experiences that guide">
-<meta property="og:description" content="Guided customer journeys, interactive documents and the automation behind them. Built in South Africa. Launching soon.">
+<meta property="og:description" content="NeoVibe builds guided customer journeys, interactive documents that replace the PDF, and AI automation for businesses in South Africa and beyond. Launching soon.">
 <meta property="og:image" content="https://www.neovibe.co/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -28,8 +35,10 @@
 <meta name="twitter:description" content="Guided customer journeys, interactive documents and the automation behind them. Launching soon.">
 <meta name="twitter:image" content="https://www.neovibe.co/og.png">
 
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 
@@ -41,7 +50,10 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "OnlineBusiness"
+      ],
       "@id": "https://www.neovibe.co/#org",
       "name": "NeoVibe",
       "legalName": "NeoVibe Digital (Pty) Ltd",
@@ -50,7 +62,13 @@
         "Neo Vibe"
       ],
       "url": "https://www.neovibe.co/",
-      "logo": "https://www.neovibe.co/logo.png",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.neovibe.co/logo.png",
+        "width": 512,
+        "height": 512,
+        "caption": "NeoVibe"
+      },
       "image": "https://www.neovibe.co/og.png",
       "email": "hello@neovibe.co",
       "foundingDate": "2026-09-03",
@@ -69,10 +87,13 @@
           "@type": "Country",
           "name": "South Africa"
         },
-        "Worldwide"
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
       ],
       "slogan": "Digital experiences that guide.",
-      "description": "NeoVibe Digital is a South African studio that builds guided customer journeys, interactive replacements for static PDFs, and the automation behind them, for hospitality, wellness and service businesses.",
+      "description": "NeoVibe Digital is a South African digital product studio and online business building guided customer journeys, interactive replacements for static PDFs, and AI-assisted automation for hospitality, wellness and service businesses.",
       "knowsAbout": [
         "Guided customer journeys",
         "Conversational commerce",
@@ -84,7 +105,11 @@
         "AI-assisted product design",
         "Mobile-first web experiences",
         "Hospitality technology",
-        "Spa and wellness technology"
+        "Spa and wellness technology",
+        "Digital rate cards",
+        "Online booking enquiries",
+        "Customer experience design",
+        "Generative engine optimisation"
       ],
       "contactPoint": [
         {
@@ -96,43 +121,34 @@
             "English"
           ]
         }
-      ]
+      ],
+      "location": {
+        "@id": "https://www.neovibe.co/#place"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "NeoVibe",
+        "logo": "https://www.neovibe.co/logo.png",
+        "slogan": "Digital experiences that guide."
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.neovibe.co/#catalog"
+      }
     },
     {
-      "@type": "ProfessionalService",
-      "@id": "https://www.neovibe.co/#business",
-      "name": "NeoVibe Digital",
-      "parentOrganization": {
-        "@id": "https://www.neovibe.co/#org"
+      "@type": "Place",
+      "@id": "https://www.neovibe.co/#place",
+      "name": "Hermanus, Western Cape, South Africa",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hermanus",
+        "addressRegion": "Western Cape",
+        "addressCountry": "ZA"
       },
-      "url": "https://www.neovibe.co/",
-      "image": "https://www.neovibe.co/og.png",
-      "email": "hello@neovibe.co",
-      "currenciesAccepted": "ZAR",
-      "paymentAccepted": "Card, EFT",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "NeoVibe digital products",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@id": "https://www.neovibe.co/#concierge"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@id": "https://www.neovibe.co/#documents"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@id": "https://www.neovibe.co/#automation"
-            }
-          }
-        ]
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -34.4187,
+        "longitude": 19.2345
       }
     },
     {
@@ -143,12 +159,26 @@
       "provider": {
         "@id": "https://www.neovibe.co/#org"
       },
-      "areaServed": "ZA",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "South Africa"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "Hotels, spas, wellness, hospitality and service businesses"
       },
-      "description": "A mobile-first guided journey that replaces long menus and rate cards. Customers answer a few simple questions, see a small set of personalised recommendations with durations and prices, and hand over to the business on WhatsApp to enquire or book."
+      "description": "A mobile-first guided journey that replaces long menus and rate cards. Customers answer a few simple questions, see a small set of personalised recommendations with durations and prices, and hand over to the business on WhatsApp to enquire or book.",
+      "url": "https://www.neovibe.co/concierge/",
+      "brand": {
+        "@type": "Brand",
+        "name": "NeoVibe"
+      }
     },
     {
       "@type": "Service",
@@ -158,8 +188,22 @@
       "provider": {
         "@id": "https://www.neovibe.co/#org"
       },
-      "areaServed": "ZA",
-      "description": "Brochures, proposals, portfolios and price lists turned into a polished, interactive link that explains itself, works on a phone and ends with a clear next step, instead of a static PDF attachment."
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "South Africa"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
+      "description": "Brochures, proposals, portfolios and price lists turned into a polished, interactive link that explains itself, works on a phone and ends with a clear next step, instead of a static PDF attachment.",
+      "url": "https://www.neovibe.co/interactive-documents/",
+      "brand": {
+        "@type": "Brand",
+        "name": "NeoVibe"
+      }
     },
     {
       "@type": "Service",
@@ -169,8 +213,22 @@
       "provider": {
         "@id": "https://www.neovibe.co/#org"
       },
-      "areaServed": "ZA",
-      "description": "The quiet back office behind the experience: enquiries routed to the right person, WhatsApp and email handovers, follow-ups, and AI-assisted workflows that remove repetitive admin."
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "South Africa"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
+      "description": "The quiet back office behind the experience: enquiries routed to the right person, WhatsApp and email handovers, follow-ups, and AI-assisted workflows that remove repetitive admin.",
+      "url": "https://www.neovibe.co/automation/",
+      "brand": {
+        "@type": "Brand",
+        "name": "NeoVibe"
+      }
     },
     {
       "@type": "WebSite",
@@ -180,13 +238,20 @@
       "publisher": {
         "@id": "https://www.neovibe.co/#org"
       },
-      "inLanguage": "en-ZA"
+      "inLanguage": "en-ZA",
+      "alternateName": [
+        "NeoVibe Digital",
+        "neovibe.co"
+      ],
+      "about": {
+        "@id": "https://www.neovibe.co/#org"
+      }
     },
     {
       "@type": "WebPage",
       "@id": "https://www.neovibe.co/#webpage",
       "url": "https://www.neovibe.co/",
-      "name": "NeoVibe | Digital experiences that guide",
+      "name": "NeoVibe | Guided digital experiences and automation, South Africa",
       "isPartOf": {
         "@id": "https://www.neovibe.co/#website"
       },
@@ -200,7 +265,19 @@
         "height": 630
       },
       "inLanguage": "en-ZA",
-      "dateModified": "2026-12-02"
+      "dateModified": "2026-12-02",
+      "description": "NeoVibe builds guided customer journeys, interactive documents that replace the PDF, and AI automation for businesses in South Africa and beyond. Launching soon.",
+      "hasPart": [
+        {
+          "@id": "https://www.neovibe.co/#concierge"
+        },
+        {
+          "@id": "https://www.neovibe.co/#documents"
+        },
+        {
+          "@id": "https://www.neovibe.co/#automation"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -237,6 +314,34 @@
             "@type": "Answer",
             "text": "Hermanus, in the Western Cape, South Africa. We work with clients anywhere."
           }
+        }
+      ]
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.neovibe.co/#catalog",
+      "name": "NeoVibe digital products",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.neovibe.co/#concierge"
+          },
+          "availability": "https://schema.org/PreOrder"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.neovibe.co/#documents"
+          },
+          "availability": "https://schema.org/PreOrder"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.neovibe.co/#automation"
+          },
+          "availability": "https://schema.org/InStock"
         }
       ]
     }
@@ -330,6 +435,7 @@ h2 em{font-style:italic;color:var(--or);font-weight:300}
 .ph,.pbody{grid-column:2;min-width:0}
 .pn{font:400 11px/1 var(--mono);letter-spacing:.08em;color:var(--mu);padding-top:12px}
 .ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.ph h3 a{color:inherit;text-decoration:none;background:linear-gradient(var(--or),var(--or)) 0 100%/0 1px no-repeat;transition:background-size .5s var(--ease)}.ph h3 a:hover{background-size:100% 1px}
 .ph h3{font:350 clamp(28px,4.2vw,52px)/1.05 var(--disp);letter-spacing:-.02em;font-variation-settings:"opsz" 144}
 .tag{font:500 10px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--or);border:1px solid rgba(242,106,33,.45);border-radius:999px;padding:7px 11px 6px}
 .tag.q{color:var(--mu);border-color:var(--hair2)}
@@ -380,7 +486,7 @@ h2 em{font-style:italic;color:var(--or);font-weight:300}
 /* footer */
 footer{border-top:1px solid var(--hair);padding:56px var(--pad) calc(36px + env(safe-area-inset-bottom))}
 .fgrid{display:grid;gap:36px;grid-template-columns:1fr}
-@media(min-width:900px){.fgrid{grid-template-columns:1.3fr 1fr 1fr}}
+@media(min-width:900px){.fgrid{grid-template-columns:1.3fr 1fr 1fr 1fr}}
 .fk{font:500 10.5px/1 var(--mono);letter-spacing:.26em;text-transform:uppercase;color:var(--mu);margin-bottom:14px}
 footer p,footer li{font:400 14px/1.75 var(--sans);color:var(--mu2)}
 footer ul{list-style:none}
@@ -457,7 +563,7 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
       <ol class="prods">
         <li class="prod rv">
           <span class="pn">01</span>
-          <div class="ph"><h3>Concierge</h3><span class="tag">Working prototype</span></div>
+          <div class="ph"><h3><a href="/concierge/">Concierge</a></h3><span class="tag">Working prototype</span></div>
           <div class="pbody">
             <p class="pd">A guided journey that replaces the long menu. Your customer answers a few simple questions about how they feel and what they want, sees a small set of recommendations with times and prices, and sends their choice straight to you on WhatsApp.</p>
             <ul class="pl"><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>Hotels and spas</li><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>Built for the phone</li><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>WhatsApp handover</li></ul>
@@ -465,7 +571,7 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
         </li>
         <li class="prod rv">
           <span class="pn">02</span>
-          <div class="ph"><h3>The PDF, reimagined</h3><span class="tag q">In development</span></div>
+          <div class="ph"><h3><a href="/interactive-documents/">The PDF, reimagined</a></h3><span class="tag q">In development</span></div>
           <div class="pbody">
             <p class="pd">Brochures, proposals, portfolios and price lists turned into a polished link that explains itself. It works beautifully on a phone, shows the reader what matters to them first, and ends with one obvious next step.</p>
             <ul class="pl"><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>Proposals</li><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>Price lists</li><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>Send anywhere</li></ul>
@@ -473,7 +579,7 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
         </li>
         <li class="prod rv">
           <span class="pn">03</span>
-          <div class="ph"><h3>Quiet automation</h3><span class="tag q">Bespoke</span></div>
+          <div class="ph"><h3><a href="/automation/">Quiet automation</a></h3><span class="tag q">Bespoke</span></div>
           <div class="pbody">
             <p class="pd">The back office nobody sees. Enquiries routed to the right person, handovers to WhatsApp and email, gentle follow-ups, and AI-assisted workflows that take repetitive admin off your desk.</p>
             <ul class="pl"><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>Enquiry routing</li><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>Follow-ups</li><li><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>AI workflows</li></ul>
@@ -544,6 +650,10 @@ footer a:hover{color:var(--iv);border-color:var(--or)}
       <div>
         <p class="fk">Contact</p>
         <ul><li><a href="mailto:hello@neovibe.co">hello@neovibe.co</a></li></ul>
+      </div>
+      <div>
+        <p class="fk">Products</p>
+        <ul><li><a href="/concierge/">Concierge</a></li><li><a href="/interactive-documents/">Interactive documents</a></li><li><a href="/automation/">Automation</a></li><li><a href="/about/">About NeoVibe</a></li></ul>
       </div>
       <div>
         <p class="fk">Policies</p>
